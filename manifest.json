@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bernoussama.offscreen-desktop",
+  "name": "Offscreen Desktop",
+  "version": "1.0.0",
+  "author": "Oussama Bernou",
+  "description": "Watch, stream, pin PiP, and interactively control isolated offscreen Wayland desktops",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Offscreen Desktop",
+    "description": "Watch, stream, pin PiP, and interactively view isolated offscreen desktops",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
